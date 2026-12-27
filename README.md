@@ -1,6 +1,6 @@
 ### Hi, I'm Anton 👋
 
-San Francisco based software engineer building developer tools for Apple platforms, mobile shipping workflows, and multi-agent coding setups.
+Bay Area based software engineer building developer tools for Apple platforms, AI workflows, and multi-agent coding setups.
 
 ### 🛠️ Open Source
 
