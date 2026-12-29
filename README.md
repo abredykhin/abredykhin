@@ -6,6 +6,7 @@ Bay Area based software engineer building developer tools for Apple platforms, A
 
 | Project | Stack | What it solves |
 | :--- | :--- | :--- |
+| **[WidgetMotion](https://github.com/abredykhin/WidgetMotion)** | Swift 6 · SwiftUI · WidgetKit | Smooth 30-60 fps animations inside iOS Home Screen, StandBy, and Lock Screen widgets using 100% public WidgetKit APIs (`59.4 fps` hardware-verified). |
 | **[xcgate](https://github.com/abredykhin/xcgate)** | Swift 6 · macOS | Kernel-locked Xcode compile queue, exclusive iOS Simulator lease pool, and real macOS memory pressure gate for parallel AI coding agents. |
 | **[revstream](https://github.com/abredykhin/revstream)** | TypeScript · Cloudflare Workers · D1 | Self-hosted RevenueCat live sales stream, WebAuthn Passkey dark PWA dashboard, and zero-RAM macOS cha-ching CLI on Cloudflare's free tier. |
 | **[shortpost](https://github.com/abredykhin/shortpost)** | Python 3 · stdlib · `ffprobe` | Zero-dependency CLI publishing short-form videos directly to Instagram Reels, YouTube Shorts, and X with dry-run defaults and 24h duplicate guards. |
